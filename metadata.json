@@ -1,0 +1,6 @@
+{
+  "name": "Ermada — Art Mural Minimaliste",
+  "description": "Affiches botaniques, abstraites et méditerranéennes minimalistes, imprimées en Tunisie sur papier premium 230g.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
